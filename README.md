@@ -54,7 +54,7 @@
 
 ### 📂 Clone the Repository  
 ```bash  
-git clone https://github.com/0Xuser100/StreamlitRNN-Sentiment.git  
+git clone https://github.com/mahmoud-abdelhamid-ai/StreamlitRNN-Sentiment.git  
 cd StreamlitRNN-Sentiment  
 ```  
 
@@ -114,7 +114,7 @@ pip install -r requirements.txt
 For questions or contributions:  
 - **Name**: Mahmoud Abdelhamid  
 - **Email**: [mahmoudabdulhamid22@gmail.com](mailto:mahmoudabdulhamid22@gmail.com)  
-- **GitHub**: [https://github.com/0Xuser100](https://github.com/0Xuser100)  
+- **GitHub**: [https://github.com/mahmoud-abdelhamid-ai](https://github.com/mahmoud-abdelhamid-ai)  
 - **LinkedIn**: [https://www.linkedin.com/in/mahmoud-abdulhamid-052244230/](https://www.linkedin.com/in/mahmoud-abdulhamid-052244230/)  
 
 ---
